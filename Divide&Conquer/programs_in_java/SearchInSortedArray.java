@@ -2,7 +2,7 @@
 import java.util.*;
 
 
-class Main {
+class SearchInSortedArray {
     
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
